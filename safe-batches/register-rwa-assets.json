@@ -1,0 +1,240 @@
+{
+  "version": "1.0",
+  "chainId": "4663",
+  "createdAt": 1787961600000,
+  "meta": {
+    "name": "Cadra — Register canonical RWA assets",
+    "description": "Register 15 canonical Robinhood Chain RWA tokens for Cadra Sets. Collateral eligibility remains disabled pending oracle and collateral policy approval.",
+    "txBuilderVersion": "1.18.0",
+    "createdFromSafeAddress": "0x58B4C49216CEe1F92e10746ee1b733FDaDf5CEA7",
+    "createdFromOwnerAddress": "0xBed724d92935b0444a870C1DEA03a570045DCD9d",
+    "checksum": ""
+  },
+  "transactions": [
+    {
+      "to": "0xbc1c27306C487c68B9F8865aBF9fa9Ae7575fb93",
+      "value": "0",
+      "data": null,
+      "contractMethod": {
+        "inputs": [
+          { "internalType": "address", "name": "asset", "type": "address" },
+          { "internalType": "bool", "name": "setEligible", "type": "bool" },
+          { "internalType": "bool", "name": "collateralEligible", "type": "bool" }
+        ],
+        "name": "configureAsset",
+        "payable": false
+      },
+      "contractInputsValues": { "asset": "0xaF3D76f1834A1d425780943C99Ea8A608f8a93f9", "setEligible": "true", "collateralEligible": "false" }
+    },
+    {
+      "to": "0xbc1c27306C487c68B9F8865aBF9fa9Ae7575fb93",
+      "value": "0",
+      "data": null,
+      "contractMethod": {
+        "inputs": [
+          { "internalType": "address", "name": "asset", "type": "address" },
+          { "internalType": "bool", "name": "setEligible", "type": "bool" },
+          { "internalType": "bool", "name": "collateralEligible", "type": "bool" }
+        ],
+        "name": "configureAsset",
+        "payable": false
+      },
+      "contractInputsValues": { "asset": "0xd0601CE157Db5bdC3162BbaC2a2C8aF5320D9EEC", "setEligible": "true", "collateralEligible": "false" }
+    },
+    {
+      "to": "0xbc1c27306C487c68B9F8865aBF9fa9Ae7575fb93",
+      "value": "0",
+      "data": null,
+      "contractMethod": {
+        "inputs": [
+          { "internalType": "address", "name": "asset", "type": "address" },
+          { "internalType": "bool", "name": "setEligible", "type": "bool" },
+          { "internalType": "bool", "name": "collateralEligible", "type": "bool" }
+        ],
+        "name": "configureAsset",
+        "payable": false
+      },
+      "contractInputsValues": { "asset": "0x322F0929c4625eD5bAd873c95208D54E1c003b2d", "setEligible": "true", "collateralEligible": "false" }
+    },
+    {
+      "to": "0xbc1c27306C487c68B9F8865aBF9fa9Ae7575fb93",
+      "value": "0",
+      "data": null,
+      "contractMethod": {
+        "inputs": [
+          { "internalType": "address", "name": "asset", "type": "address" },
+          { "internalType": "bool", "name": "setEligible", "type": "bool" },
+          { "internalType": "bool", "name": "collateralEligible", "type": "bool" }
+        ],
+        "name": "configureAsset",
+        "payable": false
+      },
+      "contractInputsValues": { "asset": "0xe93237C50D904957Cf27E7B1133b510C669c2e74", "setEligible": "true", "collateralEligible": "false" }
+    },
+    {
+      "to": "0xbc1c27306C487c68B9F8865aBF9fa9Ae7575fb93",
+      "value": "0",
+      "data": null,
+      "contractMethod": {
+        "inputs": [
+          { "internalType": "address", "name": "asset", "type": "address" },
+          { "internalType": "bool", "name": "setEligible", "type": "bool" },
+          { "internalType": "bool", "name": "collateralEligible", "type": "bool" }
+        ],
+        "name": "configureAsset",
+        "payable": false
+      },
+      "contractInputsValues": { "asset": "0x12f190a9F9d7D37a250758b26824B97CE941bF54", "setEligible": "true", "collateralEligible": "false" }
+    },
+    {
+      "to": "0xbc1c27306C487c68B9F8865aBF9fa9Ae7575fb93",
+      "value": "0",
+      "data": null,
+      "contractMethod": {
+        "inputs": [
+          { "internalType": "address", "name": "asset", "type": "address" },
+          { "internalType": "bool", "name": "setEligible", "type": "bool" },
+          { "internalType": "bool", "name": "collateralEligible", "type": "bool" }
+        ],
+        "name": "configureAsset",
+        "payable": false
+      },
+      "contractInputsValues": { "asset": "0x2e0847E8910a9732eB3fb1bb4b70a580ADAD4FE3", "setEligible": "true", "collateralEligible": "false" }
+    },
+    {
+      "to": "0xbc1c27306C487c68B9F8865aBF9fa9Ae7575fb93",
+      "value": "0",
+      "data": null,
+      "contractMethod": {
+        "inputs": [
+          { "internalType": "address", "name": "asset", "type": "address" },
+          { "internalType": "bool", "name": "setEligible", "type": "bool" },
+          { "internalType": "bool", "name": "collateralEligible", "type": "bool" }
+        ],
+        "name": "configureAsset",
+        "payable": false
+      },
+      "contractInputsValues": { "asset": "0xc0D6457C16Cc70d6790Dd43521C899C87ce02f35", "setEligible": "true", "collateralEligible": "false" }
+    },
+    {
+      "to": "0xbc1c27306C487c68B9F8865aBF9fa9Ae7575fb93",
+      "value": "0",
+      "data": null,
+      "contractMethod": {
+        "inputs": [
+          { "internalType": "address", "name": "asset", "type": "address" },
+          { "internalType": "bool", "name": "setEligible", "type": "bool" },
+          { "internalType": "bool", "name": "collateralEligible", "type": "bool" }
+        ],
+        "name": "configureAsset",
+        "payable": false
+      },
+      "contractInputsValues": { "asset": "0x6330D8C3178a418788dF01a47479c0ce7CCF450b", "setEligible": "true", "collateralEligible": "false" }
+    },
+    {
+      "to": "0xbc1c27306C487c68B9F8865aBF9fa9Ae7575fb93",
+      "value": "0",
+      "data": null,
+      "contractMethod": {
+        "inputs": [
+          { "internalType": "address", "name": "asset", "type": "address" },
+          { "internalType": "bool", "name": "setEligible", "type": "bool" },
+          { "internalType": "bool", "name": "collateralEligible", "type": "bool" }
+        ],
+        "name": "configureAsset",
+        "payable": false
+      },
+      "contractInputsValues": { "asset": "0xc72b96e0E48ecd4DC75E1e45396e26300BC39681", "setEligible": "true", "collateralEligible": "false" }
+    },
+    {
+      "to": "0xbc1c27306C487c68B9F8865aBF9fa9Ae7575fb93",
+      "value": "0",
+      "data": null,
+      "contractMethod": {
+        "inputs": [
+          { "internalType": "address", "name": "asset", "type": "address" },
+          { "internalType": "bool", "name": "setEligible", "type": "bool" },
+          { "internalType": "bool", "name": "collateralEligible", "type": "bool" }
+        ],
+        "name": "configureAsset",
+        "payable": false
+      },
+      "contractInputsValues": { "asset": "0x156E175DD063a8cE274C50654eF40e0032b3fbcF", "setEligible": "true", "collateralEligible": "false" }
+    },
+    {
+      "to": "0xbc1c27306C487c68B9F8865aBF9fa9Ae7575fb93",
+      "value": "0",
+      "data": null,
+      "contractMethod": {
+        "inputs": [
+          { "internalType": "address", "name": "asset", "type": "address" },
+          { "internalType": "bool", "name": "setEligible", "type": "bool" },
+          { "internalType": "bool", "name": "collateralEligible", "type": "bool" }
+        ],
+        "name": "configureAsset",
+        "payable": false
+      },
+      "contractInputsValues": { "asset": "0x58FfE4a942d3885bAa22D7520691F611EF09e7AA", "setEligible": "true", "collateralEligible": "false" }
+    },
+    {
+      "to": "0xbc1c27306C487c68B9F8865aBF9fa9Ae7575fb93",
+      "value": "0",
+      "data": null,
+      "contractMethod": {
+        "inputs": [
+          { "internalType": "address", "name": "asset", "type": "address" },
+          { "internalType": "bool", "name": "setEligible", "type": "bool" },
+          { "internalType": "bool", "name": "collateralEligible", "type": "bool" }
+        ],
+        "name": "configureAsset",
+        "payable": false
+      },
+      "contractInputsValues": { "asset": "0x117cc2133c37B721F49dE2A7a74833232B3B4C0C", "setEligible": "true", "collateralEligible": "false" }
+    },
+    {
+      "to": "0xbc1c27306C487c68B9F8865aBF9fa9Ae7575fb93",
+      "value": "0",
+      "data": null,
+      "contractMethod": {
+        "inputs": [
+          { "internalType": "address", "name": "asset", "type": "address" },
+          { "internalType": "bool", "name": "setEligible", "type": "bool" },
+          { "internalType": "bool", "name": "collateralEligible", "type": "bool" }
+        ],
+        "name": "configureAsset",
+        "payable": false
+      },
+      "contractInputsValues": { "asset": "0xD5f3879160bc7c32ebb4dC785F8a4F505888de68", "setEligible": "true", "collateralEligible": "false" }
+    },
+    {
+      "to": "0xbc1c27306C487c68B9F8865aBF9fa9Ae7575fb93",
+      "value": "0",
+      "data": null,
+      "contractMethod": {
+        "inputs": [
+          { "internalType": "address", "name": "asset", "type": "address" },
+          { "internalType": "bool", "name": "setEligible", "type": "bool" },
+          { "internalType": "bool", "name": "collateralEligible", "type": "bool" }
+        ],
+        "name": "configureAsset",
+        "payable": false
+      },
+      "contractInputsValues": { "asset": "0xC9a981FEE1F9DEc688bb123ccDeCc63D0deBFC4e", "setEligible": "true", "collateralEligible": "false" }
+    },
+    {
+      "to": "0xbc1c27306C487c68B9F8865aBF9fa9Ae7575fb93",
+      "value": "0",
+      "data": null,
+      "contractMethod": {
+        "inputs": [
+          { "internalType": "address", "name": "asset", "type": "address" },
+          { "internalType": "bool", "name": "setEligible", "type": "bool" },
+          { "internalType": "bool", "name": "collateralEligible", "type": "bool" }
+        ],
+        "name": "configureAsset",
+        "payable": false
+      },
+      "contractInputsValues": { "asset": "0x4a0E65A3EcceC6dBe60AE065F2e7bb85Fae35eEa", "setEligible": "true", "collateralEligible": "false" }
+    }
+  ]
+}

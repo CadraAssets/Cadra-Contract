@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv-security/
+.svm-task/
+cache/
+out/
+broadcast/
+coverage/
+lcov.info
+*.log
+.DS_Store

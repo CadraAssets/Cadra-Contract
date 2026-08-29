@@ -1,0 +1,33 @@
+# Cadra Equity 15 — immutable Set proposal
+
+- Chain ID: `4663`
+- Safe: `0x0C31EdfB2D904A32F83F18Db7517895094aa5b87`
+- Target: `0x4ec6C08c96332FcF0dF490c7951B0b1416594dC8`
+- Value: `0`
+- Function selector: `0x67ded04a` (`createSet`)
+- Name: `Cadra Equity 15`
+- Symbol: `cEQ15`
+- Issuance fee: `25` bps
+- Redemption fee: `25` bps
+- Unit per component: `10000000000000000` (`0.01` token at 18 decimals)
+- Simulated canonical address: `0x73D032Fb01b5176a3BABD4cBFCC2E5491fA7B653`
+
+## Components in required ascending address order
+
+1. SPY — `0x117cc2133c37B721F49dE2A7a74833232B3B4C0C`
+2. AMZN — `0x12f190a9F9d7D37a250758b26824B97CE941bF54`
+3. AVGO — `0x156E175DD063a8cE274C50654eF40e0032b3fbcF`
+4. GOOGL — `0x2e0847E8910a9732eB3fb1bb4b70a580ADAD4FE3`
+5. TSLA — `0x322F0929c4625eD5bAd873c95208D54E1c003b2d`
+6. SPCX — `0x4a0E65A3EcceC6dBe60AE065F2e7bb85Fae35eEa`
+7. TSM — `0x58FfE4a942d3885bAa22D7520691F611EF09e7AA`
+8. COIN — `0x6330D8C3178a418788dF01a47479c0ce7CCF450b`
+9. AAPL — `0xaF3D76f1834A1d425780943C99Ea8A608f8a93f9`
+10. META — `0xc0D6457C16Cc70d6790Dd43521C899C87ce02f35`
+11. INTC — `0xc72b96e0E48ecd4DC75E1e45396e26300BC39681`
+12. GLD — `0xC9a981FEE1F9DEc688bb123ccDeCc63D0deBFC4e`
+13. NVDA — `0xd0601CE157Db5bdC3162BbaC2a2C8aF5320D9EEC`
+14. QQQ — `0xD5f3879160bc7c32ebb4dC785F8a4F505888de68`
+15. MSFT — `0xe93237C50D904957Cf27E7B1133b510C669c2e74`
+
+The order is numeric by address as required by `CadraSetFactory`. The configuration is immutable after successful execution.
